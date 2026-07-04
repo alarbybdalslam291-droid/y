@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOYO</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- شاشة تسجيل الدخول -->
+
+<div id="loginPage">
+
+<div class="loginBox">
+
+<h1>YOYO ❤️</h1>
+
+<p>Private Space</p>
+
+<input type="text" id="username" placeholder="اسم المستخدم">
+
+<input type="password" id="password" placeholder="كلمة المرور">
+
+<button onclick="login()">دخول</button>
+
+</div>
+
+</div>
+
+<!-- الموقع -->
+
+<div id="website">
+
+<header>
+
+<div class="logo">
+
+YOYO
+
+</div>
+
+<nav>
+
+<button onclick="showSection('home')">الرئيسية</button>
+
+<button onclick="showSection('gallery')">الصور</button>
+
+<button onclick="showSection('posts')">المنشورات</button>
+
+<button onclick="showSection('profile')">البروفايل</button>
+
+<button onclick="logout()">خروج</button>
+
+</nav>
+
+</header>
+
+<!-- الرئيسية -->
+
+<section id="home" class="page">
+
+<h2>❤️ مرحباً يويو ❤️</h2>
+
+<p>
+
+دي مساحتك الخاصة...
+
+ارفعي صورك...
+
+اكتبي بوستاتك...
+
+وكل حاجة هتتحفظ على جهازك.
+
+</p>
+
+</section>
+
+<!-- الصور -->
+
+<section id="gallery" class="page">
+
+<h2>📸 معرض الصور</h2>
+
+<input
+
+type="file"
+
+id="imageInput"
+
+accept="image/*"
+
+multiple
+
+>
+
+<button onclick="uploadImages()">
+
+رفع الصور
+
+</button>
+
+<div id="galleryContainer"></div>
+
+</section>
+
+<!-- البوستات -->
+
+<section id="posts" class="page">
+
+<h2>📝 المنشورات</h2>
+
+<input
+
+id="postTitle"
+
+placeholder="عنوان البوست"
+
+>
+
+<textarea
+
+id="postText"
+
+placeholder="اكتبي أي حاجة..."
+
+></textarea>
+
+<button onclick="addPost()">
+
+نشر
+
+</button>
+
+<div id="postsContainer"></div>
+
+</section>
+
+<!-- البروفايل -->
+
+<section id="profile" class="page">
+
+<div class="profileCard">
+
+<img
+
+id="profileImage"
+
+src="https://via.placeholder.com/180"
+
+>
+
+<input
+
+type="file"
+
+id="profileInput"
+
+accept="image/*"
+
+>
+
+<button onclick="changeProfile()">
+
+تغيير الصورة
+
+</button>
+
+<h2>YOYO</h2>
+
+<p>
+
+Welcome To Your Private World ❤️
+
+</p>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
